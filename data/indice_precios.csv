@@ -1,0 +1,125 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+"Alangasí, Quito (Ecuador)",venta,todos,91,139000,106950.0,212450.0,139000,839.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-alangasi-quito-ecuador,diciembre de 2026
+"Alangasí, Quito (Ecuador)",venta,Casas,81,139700,,,139700,800.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-alangasi-quito-ecuador,diciembre de 2026
+"Baños, Cuenca (Ecuador)",venta,todos,65,135000,120000.0,159000.0,135000,891.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-banos-cuenca-ecuador,diciembre de 2026
+"Baños, Cuenca (Ecuador)",venta,Casas,46,139500,,,139500,839.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-banos-cuenca-ecuador,diciembre de 2026
+"Calderón, Quito (Ecuador)",venta,todos,118,75000,63118.0,97750.0,75000,612.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-calderon-quito-ecuador,diciembre de 2026
+"Calderón, Quito (Ecuador)",venta,Casas,95,75000,,,75000,545.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-calderon-quito-ecuador,diciembre de 2026
+"Carcelén, Quito (Ecuador)",venta,todos,115,100000,71500.0,149750.0,100000,598.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-carcelen-quito-ecuador,diciembre de 2026
+"Carcelén, Quito (Ecuador)",venta,Apartamentos,44,79000,,,79000,636.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-carcelen-quito-ecuador,diciembre de 2026
+"Carcelén, Quito (Ecuador)",venta,Casas,71,115000,,,115000,570.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-carcelen-quito-ecuador,diciembre de 2026
+"Challuabamba, Cuenca (Ecuador)",venta,todos,54,359000,223350.0,593750.0,359000,1000.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-challuabamba-cuenca-ecuador,diciembre de 2026
+"Challuabamba, Cuenca (Ecuador)",venta,Casas,52,377000,,,377000,1000.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-challuabamba-cuenca-ecuador,diciembre de 2026
+"Ciudad Celeste, Guayaquil (Ecuador)",venta,todos,137,250000,200000.0,285000.0,250000,1271.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ciudad-celeste-guayaquil-ecuador,diciembre de 2026
+"Ciudad Celeste, Guayaquil (Ecuador)",venta,Casas,123,250000,,,250000,1231.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ciudad-celeste-guayaquil-ecuador,diciembre de 2026
+"Cochapamba, Quito (Ecuador)",venta,todos,40,124000,88000.0,220000.0,124000,712.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-cochapamba-quito-ecuador,diciembre de 2026
+"Conocoto, Quito (Ecuador)",venta,todos,371,112000,86900.0,159450.0,112000,769.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-conocoto-quito-ecuador,diciembre de 2026
+"Conocoto, Quito (Ecuador)",venta,Apartamentos,70,79000,,,79000,895.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-conocoto-quito-ecuador,diciembre de 2026
+"Conocoto, Quito (Ecuador)",venta,Casas,301,122900,,,122900,746.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-conocoto-quito-ecuador,diciembre de 2026
+Cuenca (Ecuador),venta,todos,1277,173000,125000.0,289000.0,173000,1015.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),venta,Apartamentos,402,140000,,,140000,1249.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),venta,Casas,823,210000,,,210000,884.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),venta,Estudios y apartaestudios,52,91500,,,91500,1676.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-cuenca-ecuador,diciembre de 2026
+"Cumbayá, Quito (Ecuador)",venta,todos,523,260000,189000.0,420000.0,260000,1270.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-cumbaya-quito-ecuador,diciembre de 2026
+"Cumbayá, Quito (Ecuador)",venta,Apartamentos,214,220000,,,220000,1547.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-cumbaya-quito-ecuador,diciembre de 2026
+"Cumbayá, Quito (Ecuador)",venta,Casas,290,352500,,,352500,1076.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-cumbaya-quito-ecuador,diciembre de 2026
+Ecuador,venta,todos,8780,175000,115000.0,285000.0,175000,965.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ecuador,diciembre de 2026
+Ecuador,venta,Apartamentos,3335,155873,,,155873,1131.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ecuador,diciembre de 2026
+Ecuador,venta,Casas,5204,200000,,,200000,852.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ecuador,diciembre de 2026
+Ecuador,venta,Estudios y apartaestudios,224,97270,,,97270,1849.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ecuador,diciembre de 2026
+"El Batán, Cuenca (Ecuador)",venta,todos,47,165000,120559.0,290000.0,165000,1370.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-batan-cuenca-ecuador,diciembre de 2026
+"El Batán, Quito (Ecuador)",venta,todos,99,189500,140000.0,250250.0,189500,1070.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-batan-quito-ecuador,diciembre de 2026
+"El Batán, Quito (Ecuador)",venta,Apartamentos,72,176500,,,176500,1106.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-batan-quito-ecuador,diciembre de 2026
+"El Bosque, Quito (Ecuador)",venta,todos,53,220000,165000.0,292000.0,220000,814.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-bosque-quito-ecuador,diciembre de 2026
+"El Bosque, Quito (Ecuador)",venta,Apartamentos,49,216500,,,216500,833.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-bosque-quito-ecuador,diciembre de 2026
+"El Condado, Quito (Ecuador)",venta,todos,151,145000,102500.0,207885.0,145000,720.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-condado-quito-ecuador,diciembre de 2026
+"El Condado, Quito (Ecuador)",venta,Apartamentos,90,132495,,,132495,794.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-condado-quito-ecuador,diciembre de 2026
+"El Condado, Quito (Ecuador)",venta,Casas,61,199000,,,199000,659.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-condado-quito-ecuador,diciembre de 2026
+"El Ejido, Cuenca (Ecuador)",venta,todos,61,185000,131000.0,235000.0,185000,1303.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-ejido-cuenca-ecuador,diciembre de 2026
+"El Ejido, Cuenca (Ecuador)",venta,Apartamentos,34,175000,,,175000,1364.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-ejido-cuenca-ecuador,diciembre de 2026
+"El Sagrario, Cuenca (Ecuador)",venta,todos,35,242880,137750.0,472500.0,242880,1002.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-el-sagrario-cuenca-ecuador,diciembre de 2026
+"Gil Ramírez Dávalos, Cuenca (Ecuador)",venta,todos,34,225000,142750.0,282500.0,225000,1019.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-gil-ramirez-davalos-cuenca-ecuador,diciembre de 2026
+"González Suárez, Quito (Ecuador)",venta,todos,133,220000,159000.0,339900.0,220000,1360.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-gonzalez-suarez-quito-ecuador,diciembre de 2026
+"González Suárez, Quito (Ecuador)",venta,Apartamentos,120,220000,,,220000,1356.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-gonzalez-suarez-quito-ecuador,diciembre de 2026
+"Granda Centeno, Quito (Ecuador)",venta,todos,41,158000,138000.0,225000.0,158000,1090.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-granda-centeno-quito-ecuador,diciembre de 2026
+"Granda Centeno, Quito (Ecuador)",venta,Apartamentos,35,152000,,,152000,1130.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-granda-centeno-quito-ecuador,diciembre de 2026
+Guayaquil (Ecuador),venta,todos,3032,200000,130000.0,330000.0,200000,1092.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),venta,Apartamentos,933,175000,,,175000,1429.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),venta,Casas,2061,230000,,,230000,977.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),venta,Estudios y apartaestudios,38,120000,,,120000,1982.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-guayaquil-ecuador,diciembre de 2026
+"Huaynacápac, Cuenca (Ecuador)",venta,todos,51,192500,135500.0,295000.0,192500,1245.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-huaynacapac-cuenca-ecuador,diciembre de 2026
+"Iñaquito, Quito (Ecuador)",venta,todos,201,168000,125000.0,235000.0,168000,1337.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-inaquito-quito-ecuador,diciembre de 2026
+"Iñaquito, Quito (Ecuador)",venta,Apartamentos,163,179405,,,179405,1293.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-inaquito-quito-ecuador,diciembre de 2026
+"Itchimbía, Quito (Ecuador)",venta,todos,33,165000,87000.0,330000.0,165000,706.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-itchimbia-quito-ecuador,diciembre de 2026
+"Jipijapa, Quito (Ecuador)",venta,todos,48,265000,136000.0,398000.0,265000,974.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-jipijapa-quito-ecuador,diciembre de 2026
+"Kennedy, Quito (Ecuador)",venta,todos,92,111900,85875.0,158500.0,111900,738.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-kennedy-quito-ecuador,diciembre de 2026
+"Kennedy, Quito (Ecuador)",venta,Apartamentos,56,93750,,,93750,791.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-kennedy-quito-ecuador,diciembre de 2026
+"Kennedy, Quito (Ecuador)",venta,Casas,36,160250,,,160250,615.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-kennedy-quito-ecuador,diciembre de 2026
+"La Carolina, Quito (Ecuador)",venta,todos,220,169950,122493.0,229250.0,169950,1783.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-la-carolina-quito-ecuador,diciembre de 2026
+"La Carolina, Quito (Ecuador)",venta,Apartamentos,170,189675,,,189675,1661.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-la-carolina-quito-ecuador,diciembre de 2026
+"La Carolina, Quito (Ecuador)",venta,Estudios y apartaestudios,40,97770,,,97770,2486.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-la-carolina-quito-ecuador,diciembre de 2026
+"La Concepción, Quito (Ecuador)",venta,todos,49,135000,98000.0,279990.0,135000,735.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-la-concepcion-quito-ecuador,diciembre de 2026
+"La Mariscal, Quito (Ecuador)",venta,todos,41,129000,96500.0,220000.0,129000,806.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-la-mariscal-quito-ecuador,diciembre de 2026
+"La Mariscal, Quito (Ecuador)",venta,Apartamentos,31,118000,,,118000,,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-la-mariscal-quito-ecuador,diciembre de 2026
+"Machángara, Cuenca (Ecuador)",venta,todos,51,195000,143930.0,322500.0,195000,1079.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-machangara-cuenca-ecuador,diciembre de 2026
+"Machángara, Cuenca (Ecuador)",venta,Casas,34,280000,,,280000,1061.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-machangara-cuenca-ecuador,diciembre de 2026
+"Marianitas, Quito (Ecuador)",venta,todos,34,70177,60343.0,81175.0,70177,588.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-marianitas-quito-ecuador,diciembre de 2026
+"Marianitas, Quito (Ecuador)",venta,Casas,30,69050,,,69050,583.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-marianitas-quito-ecuador,diciembre de 2026
+"Mitad del Mundo, Quito (Ecuador)",venta,todos,52,95000,69800.0,156225.0,95000,671.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-mitad-del-mundo-quito-ecuador,diciembre de 2026
+"Mitad del Mundo, Quito (Ecuador)",venta,Casas,48,95000,,,95000,671.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-mitad-del-mundo-quito-ecuador,diciembre de 2026
+"Nayón, Quito (Ecuador)",venta,todos,114,284250,199225.0,415875.0,284250,1050.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-nayon-quito-ecuador,diciembre de 2026
+"Nayón, Quito (Ecuador)",venta,Casas,94,302950,,,302950,1103.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-nayon-quito-ecuador,diciembre de 2026
+"Norte de Quito, Quito (Ecuador)",venta,todos,78,155500,105000.0,200000.0,155500,746.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-norte-de-quito-quito-ecuador,diciembre de 2026
+"Norte de Quito, Quito (Ecuador)",venta,Apartamentos,52,157000,,,157000,762.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-norte-de-quito-quito-ecuador,diciembre de 2026
+"Nulti, Cuenca (Ecuador)",venta,todos,38,377500,252500.0,537500.0,377500,1042.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-nulti-cuenca-ecuador,diciembre de 2026
+"Nulti, Cuenca (Ecuador)",venta,Casas,37,380000,,,380000,1064.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-nulti-cuenca-ecuador,diciembre de 2026
+"Pomasqui, Quito (Ecuador)",venta,todos,53,90000,76000.0,119990.0,90000,639.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-pomasqui-quito-ecuador,diciembre de 2026
+"Pomasqui, Quito (Ecuador)",venta,Casas,50,96400,,,96400,652.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-pomasqui-quito-ecuador,diciembre de 2026
+"Ponceano, Quito (Ecuador)",venta,todos,131,116000,93500.0,155250.0,116000,721.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ponceano-quito-ecuador,diciembre de 2026
+"Ponceano, Quito (Ecuador)",venta,Apartamentos,77,108000,,,108000,794.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ponceano-quito-ecuador,diciembre de 2026
+"Ponceano, Quito (Ecuador)",venta,Casas,52,171500,,,171500,650.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ponceano-quito-ecuador,diciembre de 2026
+"Puembo, Quito (Ecuador)",venta,todos,96,299500,204347.0,463098.0,299500,1174.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-puembo-quito-ecuador,diciembre de 2026
+"Puembo, Quito (Ecuador)",venta,Casas,91,290000,,,290000,1166.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-puembo-quito-ecuador,diciembre de 2026
+"Puengasí, Quito (Ecuador)",venta,todos,32,84650,65750.0,115000.0,84650,540.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-puengasi-quito-ecuador,diciembre de 2026
+Quito (Ecuador),venta,todos,4478,160000,104824.0,250000.0,160000,893.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),venta,Apartamentos,2001,151619,,,151619,1016.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),venta,Casas,2326,180000,,,180000,768.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),venta,Estudios y apartaestudios,134,96000,,,96000,1881.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-quito-ecuador,diciembre de 2026
+"Quito Tenis, Quito (Ecuador)",venta,todos,133,231921,189000.0,290000.0,231921,1091.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-quito-tenis-quito-ecuador,diciembre de 2026
+"Quito Tenis, Quito (Ecuador)",venta,Apartamentos,120,233461,,,233461,1072.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-quito-tenis-quito-ecuador,diciembre de 2026
+"Ricaurte, Cuenca (Ecuador)",venta,todos,44,148000,120000.0,219750.0,148000,901.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ricaurte-cuenca-ecuador,diciembre de 2026
+"Ricaurte, Cuenca (Ecuador)",venta,Casas,41,148000,,,148000,883.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-ricaurte-cuenca-ecuador,diciembre de 2026
+"Roca, Guayaquil (Ecuador)",venta,todos,40,186000,117250.0,407750.0,186000,1180.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-roca-guayaquil-ecuador,diciembre de 2026
+"Roca, Guayaquil (Ecuador)",venta,Casas,30,249500,,,249500,,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-roca-guayaquil-ecuador,diciembre de 2026
+"Rumipamba, Quito (Ecuador)",venta,todos,32,164000,119750.0,211250.0,164000,904.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-rumipamba-quito-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",venta,todos,839,395000,280000.0,587500.0,395000,1500.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-samborondon-guayaquil-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",venta,Apartamentos,294,302500,,,302500,1860.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-samborondon-guayaquil-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",venta,Casas,541,469990,,,469990,1333.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-samborondon-guayaquil-ecuador,diciembre de 2026
+"San Blas, Cuenca (Ecuador)",venta,todos,60,320000,149575.0,550000.0,320000,984.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-blas-cuenca-ecuador,diciembre de 2026
+"San Blas, Cuenca (Ecuador)",venta,Casas,48,472500,,,472500,767.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-blas-cuenca-ecuador,diciembre de 2026
+"San Eduardo, Guayaquil (Ecuador)",venta,todos,48,124500,79500.0,171250.0,124500,939.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-eduardo-guayaquil-ecuador,diciembre de 2026
+"San Eduardo, Guayaquil (Ecuador)",venta,Casas,32,125000,,,125000,,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-eduardo-guayaquil-ecuador,diciembre de 2026
+"San Isidro del Inca, Quito (Ecuador)",venta,todos,65,95000,78000.0,119000.0,95000,720.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-isidro-del-inca-quito-ecuador,diciembre de 2026
+"San Isidro del Inca, Quito (Ecuador)",venta,Apartamentos,30,87250,,,87250,760.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-isidro-del-inca-quito-ecuador,diciembre de 2026
+"San Isidro del Inca, Quito (Ecuador)",venta,Casas,33,95900,,,95900,632.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-isidro-del-inca-quito-ecuador,diciembre de 2026
+"San Joaquín, Cuenca (Ecuador)",venta,todos,45,228900,148500.0,350000.0,228900,1014.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-joaquin-cuenca-ecuador,diciembre de 2026
+"San Joaquín, Cuenca (Ecuador)",venta,Casas,35,239000,,,239000,,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-joaquin-cuenca-ecuador,diciembre de 2026
+"San Sebastián, Cuenca (Ecuador)",venta,todos,110,188500,127425.0,283665.0,188500,1029.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-sebastian-cuenca-ecuador,diciembre de 2026
+"San Sebastián, Cuenca (Ecuador)",venta,Apartamentos,61,185000,,,185000,1108.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-sebastian-cuenca-ecuador,diciembre de 2026
+"San Sebastián, Cuenca (Ecuador)",venta,Casas,46,203500,,,203500,875.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-san-sebastian-cuenca-ecuador,diciembre de 2026
+"Solca, Quito (Ecuador)",venta,todos,75,135000,98500.0,199450.0,135000,796.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-solca-quito-ecuador,diciembre de 2026
+"Solca, Quito (Ecuador)",venta,Apartamentos,39,100000,,,100000,859.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-solca-quito-ecuador,diciembre de 2026
+"Solca, Quito (Ecuador)",venta,Casas,36,199450,,,199450,745.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-solca-quito-ecuador,diciembre de 2026
+"Sur de Quito, Quito (Ecuador)",venta,todos,158,109000,71238.0,178750.0,109000,536.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-sur-de-quito-quito-ecuador,diciembre de 2026
+"Sur de Quito, Quito (Ecuador)",venta,Apartamentos,51,65000,,,65000,688.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-sur-de-quito-quito-ecuador,diciembre de 2026
+"Sur de Quito, Quito (Ecuador)",venta,Casas,106,131450,,,131450,495.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-sur-de-quito-quito-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",venta,todos,1040,155000,107375.0,230000.0,155000,835.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",venta,Apartamentos,381,145000,,,145000,1145.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",venta,Casas,632,165000,,,165000,738.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-tarqui-guayaquil-ecuador,diciembre de 2026
+"Totoracocha, Cuenca (Ecuador)",venta,todos,37,185000,140000.0,289000.0,185000,876.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-totoracocha-cuenca-ecuador,diciembre de 2026
+"Tumbaco, Quito (Ecuador)",venta,todos,381,199000,140000.0,290000.0,199000,1084.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-tumbaco-quito-ecuador,diciembre de 2026
+"Tumbaco, Quito (Ecuador)",venta,Apartamentos,75,135000,,,135000,1132.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-tumbaco-quito-ecuador,diciembre de 2026
+"Tumbaco, Quito (Ecuador)",venta,Casas,305,210000,,,210000,1050.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-tumbaco-quito-ecuador,diciembre de 2026
+"Yanuncay, Cuenca (Ecuador)",venta,todos,131,150000,114000.0,205750.0,150000,1411.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-yanuncay-cuenca-ecuador,diciembre de 2026
+"Yanuncay, Cuenca (Ecuador)",venta,Apartamentos,61,145000,,,145000,1422.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-yanuncay-cuenca-ecuador,diciembre de 2026
+"Yanuncay, Cuenca (Ecuador)",venta,Casas,53,190000,,,190000,1029.0,USD,Ecuador,https://www.aptologia.com/estudios/indice-precios-venta-yanuncay-cuenca-ecuador,diciembre de 2026

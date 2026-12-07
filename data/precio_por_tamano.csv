@@ -1,0 +1,38 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+"Conocoto, Quito (Ecuador)",venta,70-99,58,76900,946,76900,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-conocoto-quito-ecuador,diciembre de 2026
+"Conocoto, Quito (Ecuador)",venta,100-149,107,104900,850,104900,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-conocoto-quito-ecuador,diciembre de 2026
+"Conocoto, Quito (Ecuador)",venta,150+,190,152500,638,152500,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-conocoto-quito-ecuador,diciembre de 2026
+Cuenca (Ecuador),venta,40-69,55,98231,1682,98231,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),venta,70-99,98,113113,1407,113113,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),venta,100-149,223,135000,1087,135000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),venta,150+,669,249000,868,249000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-cuenca-ecuador,diciembre de 2026
+"Cumbayá, Quito (Ecuador)",venta,70-99,31,168000,1890,168000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-cumbaya-quito-ecuador,diciembre de 2026
+"Cumbayá, Quito (Ecuador)",venta,100-149,91,189000,1542,189000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-cumbaya-quito-ecuador,diciembre de 2026
+"Cumbayá, Quito (Ecuador)",venta,150+,369,325000,1117,325000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-cumbaya-quito-ecuador,diciembre de 2026
+Ecuador,venta,<40,70,71371,2379,71371,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-ecuador,diciembre de 2026
+Ecuador,venta,40-69,305,91500,1558,91500,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-ecuador,diciembre de 2026
+Ecuador,venta,70-99,1000,98000,1138,98000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-ecuador,diciembre de 2026
+Ecuador,venta,100-149,1755,128000,1042,128000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-ecuador,diciembre de 2026
+Ecuador,venta,150+,4975,240000,864,240000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-ecuador,diciembre de 2026
+Guayaquil (Ecuador),venta,40-69,74,104900,1771,104900,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),venta,70-99,323,110000,1282,110000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),venta,100-149,518,145000,1156,145000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-guayaquil-ecuador,diciembre de 2026
+Guayaquil (Ecuador),venta,150+,1796,270000,1012,270000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-guayaquil-ecuador,diciembre de 2026
+"Iñaquito, Quito (Ecuador)",venta,70-99,38,144088,1710,144088,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-inaquito-quito-ecuador,diciembre de 2026
+"Iñaquito, Quito (Ecuador)",venta,100-149,43,160000,1359,160000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-inaquito-quito-ecuador,diciembre de 2026
+"Iñaquito, Quito (Ecuador)",venta,150+,80,242500,946,242500,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-inaquito-quito-ecuador,diciembre de 2026
+"La Carolina, Quito (Ecuador)",venta,70-99,52,175200,2173,175200,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-la-carolina-quito-ecuador,diciembre de 2026
+"La Carolina, Quito (Ecuador)",venta,100-149,52,199495,1740,199495,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-la-carolina-quito-ecuador,diciembre de 2026
+"La Carolina, Quito (Ecuador)",venta,150+,53,220000,941,220000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-la-carolina-quito-ecuador,diciembre de 2026
+Quito (Ecuador),venta,<40,49,73343,2474,73343,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),venta,40-69,170,88250,1477,88250,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),venta,70-99,576,89500,1025,89500,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),venta,100-149,1010,119900,964,119900,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),venta,150+,2528,220000,800,220000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-quito-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",venta,70-99,36,170000,2113,170000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-samborondon-guayaquil-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",venta,100-149,85,206200,1720,206200,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-samborondon-guayaquil-ecuador,diciembre de 2026
+"Samborondón, Guayaquil (Ecuador)",venta,150+,606,437500,1460,437500,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-samborondon-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",venta,40-69,36,104000,2033,104000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",venta,70-99,138,97500,1129,97500,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",venta,100-149,234,120000,1000,120000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-tarqui-guayaquil-ecuador,diciembre de 2026
+"Tarqui, Guayaquil (Ecuador)",venta,150+,526,190000,710,190000,USD,Ecuador,https://www.aptologia.com/estudios/precio-por-tamano-venta-tarqui-guayaquil-ecuador,diciembre de 2026

@@ -1,0 +1,48 @@
+ciudad,barrio,operacion,n,mediana_local,mediana_m2_local,moneda,pais,estudio_url,periodo
+Cuenca (Ecuador),Baños,venta,65,135000,891,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),Ricaurte,venta,44,148000,901,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),Yanuncay,venta,131,150000,1411,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),El Batán,venta,47,165000,1370,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),El Ejido,venta,61,185000,1303,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),Totoracocha,venta,37,185000,876,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),San Sebastián,venta,110,188500,1029,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),Huaynacápac,venta,51,192500,1245,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),Machángara,venta,51,195000,1079,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),Gil Ramírez Dávalos,venta,34,225000,1019,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),San Joaquín,venta,45,228900,1014,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),El Sagrario,venta,35,242880,1002,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),San Blas,venta,60,320000,984,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),Challuabamba,venta,54,359000,1000,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Cuenca (Ecuador),Nulti,venta,38,377500,1042,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador,diciembre de 2026
+Quito (Ecuador),Marianitas,venta,34,70177,588,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Calderón,venta,118,75000,612,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Puengasí,venta,32,84650,540,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Pomasqui,venta,53,90000,639,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Mitad del Mundo,venta,52,95000,671,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),San Isidro del Inca,venta,65,95000,720,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Carcelén,venta,115,100000,598,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Sur de Quito,venta,158,109000,536,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Kennedy,venta,92,111900,738,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Conocoto,venta,371,112000,769,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Ponceano,venta,131,116000,721,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Cochapamba,venta,40,124000,712,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),La Mariscal,venta,41,129000,806,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Solca,venta,75,135000,796,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),La Concepción,venta,49,135000,735,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Alangasí,venta,91,139000,839,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),El Condado,venta,151,145000,720,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Norte de Quito,venta,78,155500,746,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Granda Centeno,venta,41,158000,1090,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Rumipamba,venta,32,164000,904,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Itchimbía,venta,33,165000,706,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Iñaquito,venta,201,168000,1337,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),La Carolina,venta,220,169950,1783,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),El Batán,venta,99,189500,1070,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Tumbaco,venta,381,199000,1084,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),El Bosque,venta,53,220000,814,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),González Suárez,venta,133,220000,1360,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Quito Tenis,venta,133,231921,1091,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Cumbayá,venta,523,260000,1270,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Jipijapa,venta,48,265000,974,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Nayón,venta,114,284250,1050,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026
+Quito (Ecuador),Puembo,venta,96,299500,1174,USD,Ecuador,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-quito-ecuador,diciembre de 2026

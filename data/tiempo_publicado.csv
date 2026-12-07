@@ -1,0 +1,4 @@
+lugar,operacion,n_retirados,mediana_dias,p25_dias,p75_dias,pct_7d,pct_30d,pais,estudio_url,periodo
+Cuenca (Ecuador),venta,76,7,7,13,67.11,100.0,Ecuador,https://www.aptologia.com/estudios/tiempo-publicado-venta-cuenca-ecuador,diciembre de 2026
+Ecuador,venta,217,7,3,16,55.3,99.08,Ecuador,https://www.aptologia.com/estudios/tiempo-publicado-venta-ecuador,diciembre de 2026
+Quito (Ecuador),venta,100,7,1,16,54.0,99.0,Ecuador,https://www.aptologia.com/estudios/tiempo-publicado-venta-quito-ecuador,diciembre de 2026
